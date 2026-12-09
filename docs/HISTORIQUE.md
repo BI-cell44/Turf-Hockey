@@ -4,6 +4,10 @@ Chronologie des demandes de l'utilisateur et de ce qui a été livré. Les numé
 
 ---
 
+## 09/12/2026 — Gardien plus efficace contre le porteur
+- Choix de l'utilisateur : on peut de nouveau entrer dans le but avec la balle (règle réelle). La butée à 0,4 m de la ligne est supprimée.
+- À la place, le gardien IA sort sur le porteur dans le cercle (distance réduite) et tente de lui prendre la balle à moins de 1,7 m (une tentative par seconde ; réussite .55 + 1,5 × `gk` du niveau, soit ≈ 18 % Débutant à 70 % Légende). Test : course droite vers le but contre un gardien Top player en salle : 15 balles prises sur 20, 5 buts.
+
 ## 22/11/2026 (nuit) — Firefox corrigé, balle portée dans le but interdite
 - **Firefox (écran noir)** : le jeu dessinait correctement (pixels lus = bonnes couleurs) mais Firefox 160 / Windows affichait le canvas en noir. Solution : canvas logiciel (`willReadFrequently:true`) automatique sur Firefox. Options de dépannage dans l'adresse : `?sw=1` / `?sw=0` (forcer ou non le canvas logiciel), `?alpha=0`, `?cs=0`, `?debug=1` (ligne de diagnostic). Les erreurs JavaScript s'affichent en rouge à l'écran (`fail`).
 - **Gameplay** : on ne peut plus entrer dans le but en portant la balle ; la balle portée est bloquée à 0,4 m de la ligne de but, il faut tirer (l'IA tire déjà dans le cercle).
