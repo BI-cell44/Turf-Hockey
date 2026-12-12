@@ -4,6 +4,9 @@ Chronologie des demandes de l'utilisateur et de ce qui a été livré. Les numé
 
 ---
 
+## 12/12/2026 — Lien vers la version 3D
+- Demande de l'utilisateur : « dans Turf Hockey, mettre un bandeau ou une étiquette qui incite les joueurs à jouer à la version 3D ». Seul ajout : une étiquette jaune « Nouveau · Essaie Turf Hockey 3D, la version en 3D du jeu → » sous le sous-titre du menu, lien vers https://bi-cell44.github.io/hockey-en-ligne/ (nouvel onglet). Rien d'autre ne change. Test de fumée : OK.
+
 ## 09/12/2026 — Gardien plus efficace contre le porteur
 - Choix de l'utilisateur : on peut de nouveau entrer dans le but avec la balle (règle réelle). La butée à 0,4 m de la ligne est supprimée.
 - À la place, le gardien IA sort sur le porteur dans le cercle (distance réduite) et tente de lui prendre la balle à moins de 1,7 m (une tentative par seconde ; réussite .55 + 1,5 × `gk` du niveau, soit ≈ 18 % Débutant à 70 % Légende). Test : course droite vers le but contre un gardien Top player en salle : 15 balles prises sur 20, 5 buts.

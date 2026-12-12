@@ -48,3 +48,5 @@ Quand un élément est terminé, le retirer d'ici et l'ajouter dans `HISTORIQUE.
 - P3 — Mode 2 joueurs sur un même écran tactile (un joystick par côté).
 - P3 — Séparer le JS en modules si le fichier dépasse ~1500 lignes (en gardant une version un-seul-fichier pour l'Artifact).
 - P3 — Tests automatisés plus poussés (simulation accélérée, assertions sur les règles).
+
+- [x] 12/12 : étiquette « Essaie Turf Hockey 3D » dans le menu, lien vers la version 3D.

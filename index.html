@@ -53,6 +53,7 @@ body{background:var(--night);color:var(--ink);font-family:var(--f-body);overflow
   background:radial-gradient(ellipse at 50% 35%,rgba(8,17,31,.55),rgba(8,17,31,.94) 70%)}
 .card{width:min(800px,100%);display:flex;flex-direction:column;gap:16px;margin:auto}
 .card.l{align-items:flex-start}
+.vers3d{display:inline-flex;align-self:flex-start;width:fit-content;align-items:center;gap:8px;margin:8px 0 2px;padding:6px 12px;border-radius:999px;background:#ffd54f;color:#0f1c2a;font-weight:700;font-size:14px;text-decoration:none}.vers3d b{background:#c8102e;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.vers3d:hover{filter:brightness(1.08)}
 .kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
 h1{margin:0;font-family:var(--f-disp);font-weight:800;font-size:clamp(60px,12vw,128px);line-height:.82;text-transform:uppercase;
   transform:skewX(-8deg);transform-origin:left bottom;letter-spacing:.01em;text-wrap:balance}
@@ -201,6 +202,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   <section id="menu" class="screen">
     <div class="card">
       <div class="kick">Hockey sur gazon et en salle · jusqu'à 4 joueurs</div>
+      <a class="vers3d" id="vers3d" href="https://bi-cell44.github.io/hockey-en-ligne/" target="_blank" rel="noopener noreferrer"><b>Nouveau</b> Essaie Turf Hockey 3D, la version en 3D du jeu →</a>
       <h1>Turf Hockey <em>26</em></h1>
       <div class="opts" id="opts"></div>
       <p class="rule" id="modeDesc"></p>
